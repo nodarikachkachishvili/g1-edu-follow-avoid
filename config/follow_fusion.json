@@ -1,0 +1,136 @@
+{
+ "results": {
+  "robot (head only)": {
+   "swaps": 1,
+   "breaks": 10,
+   "dups": 15,
+   "ids": 35,
+   "ids_per_min": 5.336260654549494,
+   "seen": 0.6047857969895793,
+   "minutes": 6.558899998664856
+  },
+  "top only": {
+   "swaps": 7,
+   "breaks": 52,
+   "dups": 47,
+   "ids": 73,
+   "ids_per_min": 11.129915079488946,
+   "seen": 1.0,
+   "minutes": 6.558899998664856
+  },
+  "fused (both)": {
+   "swaps": 6,
+   "breaks": 49,
+   "dups": 60,
+   "ids": 75,
+   "ids_per_min": 11.434844259748916,
+   "seen": 1.0,
+   "minutes": 6.558899998664856
+  },
+  "top only, odometry": {
+   "swaps": 7,
+   "breaks": 48,
+   "dups": 21,
+   "ids": 64,
+   "ids_per_min": 9.757733768319074,
+   "seen": 0.9922809725974527,
+   "minutes": 6.558899998664856
+  },
+  "fused, odometry": {
+   "swaps": 6,
+   "breaks": 45,
+   "dups": 34,
+   "ids": 67,
+   "ids_per_min": 10.215127538709032,
+   "seen": 0.99266692396758,
+   "minutes": 6.558899998664856
+  },
+  "follow_sim": {
+   "robot (head only)": {
+    "right": 0.5746815901196449,
+    "wrong": 0.09455808568120416,
+    "none": 0.3307603241991509,
+    "switches": 27,
+    "ghost": 0.0
+   },
+   "top only, odometry": {
+    "right": 0.22848321111539946,
+    "wrong": 0.025858741798533386,
+    "none": 0.7456580470860672,
+    "switches": 8,
+    "ghost": 0.0
+   },
+   "fused, odometry": {
+    "right": 0.4291779235816287,
+    "wrong": 0.031648012350443844,
+    "none": 0.5391740640679274,
+    "switches": 8,
+    "ghost": 0.0
+   },
+   "robot + re-find by legs": {
+    "right": 0.5862601312234659,
+    "wrong": 0.09455808568120416,
+    "none": 0.31918178309532996,
+    "switches": 27,
+    "ghost": 0.0
+   },
+   "fused + re-find, no lidar": {
+    "right": 0.8031648012350444,
+    "wrong": 0.1080663836356619,
+    "none": 0.08876881512929372,
+    "switches": 11,
+    "ghost": 0.0011578541103820917
+   },
+   "fused + re-find + lidar": {
+    "right": 0.8131995368583559,
+    "wrong": 0.1080663836356619,
+    "none": 0.07873407950598224,
+    "switches": 11,
+    "ghost": 0.0
+   },
+   "fused + re-find (tuned)": {
+    "right": 0.8475492087996912,
+    "wrong": 0.1080663836356619,
+    "none": 0.04438440756464686,
+    "switches": 12,
+    "ghost": 0.0
+   }
+  }
+ },
+ "mount": {
+  "yaw": -0.08685697813581499,
+  "x": 0.11841562883790879,
+  "y": 0.015163875118306372,
+  "residual_median_m": 0.09242230396233689,
+  "frames": 1159,
+  "inliers": 0.9844693701466781,
+  "note": "fitted by tools/calib_topcam.py from people seen by both cameras; pitch/roll from the camera IMU",
+  "fitted": "2026-11-25 21:50:00"
+ },
+ "evaluated": "2026-11-25 21:58:52",
+ "tuned_candidate": {
+  "lidar_min": 3,
+  "match_head_top": 0.5,
+  "gate": 0.6,
+  "keep": 3.0,
+  "w_upper": 0.5,
+  "w_lower": 0.2,
+  "w_legs": 0.3,
+  "reid_thr": 0.5,
+  "pos_weight": 0.3,
+  "ema": 0.15
+ },
+ "params": {
+  "lidar_min": 3,
+  "match_head_top": 0.6,
+  "gate": 0.8,
+  "keep": 2.0,
+  "w_upper": 0.5,
+  "w_lower": 0.2,
+  "w_legs": 0.3,
+  "reid_thr": 0.5,
+  "pos_weight": 0.3,
+  "ema": 0.15
+ },
+ "note": "params = cashier/fusion.py defaults (incl. lidar reflection check). Follow simulation, 6.6 min / 5 sessions: both cameras + re-find + lidar 81.3 % right / 10.8 % wrong / 11 switches; robot head-only + re-find by legs 58.6 / 9.5 / 27. tuned_candidate is from a grid search on the same data - too little data to trust over the defaults."
+}

@@ -1,0 +1,10 @@
+{
+ "yaw": 0.09442231253289324,
+ "x": 0.067,
+ "y": 0.04,
+ "residual_median_m": 0.108,
+ "frames": 3009,
+ "inliers": 0.98,
+ "note": "2026-12-01 full refit (yaw + x, y) on all 13 follow sessions of 2026-12-01 (3009 frames with one person in both cameras, tools/calib_topcam.py fit on dets_1201): yaw +8.5 -> +5.4 deg, x -0.009 -> +0.067, y -0.006 -> +0.040; residual to the head camera 11.8 -> 10.8 cm; fitted on half the sessions, the other half 12.9 -> 10.2 cm. Sessions agree (yaw +4.8..+7.3 deg in the 8 with > 100 frames). Before: 2026-12-01: yaw +4.0 deg (was +4.5): after the mount changed (IMU pitch -5.1 -> -0.9 deg) the top camera put people a median 4.0 deg further right than the head camera (62 frames with one person in both, 2026-12-01 16:30 run) and the robot followed slightly right of the person; yaw-only correction (",
+ "fitted": "2026-12-01 23:29:10"
+}

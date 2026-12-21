@@ -1,0 +1,20 @@
+{
+ "ready": "Ready.",
+ "locked": "I see you. I'm following you.",
+ "refound": "There you are. Following you.",
+ "cant_see": "I can't see you.",
+ "lost": "I lost you. Where are you?",
+ "holding": "I lost you. Please stand in front of me.",
+ "slowing": "Obstacle ahead. Slowing down.",
+ "blocked": "The way is blocked.",
+ "not_walking": "Put me in walking mode first.",
+ "yielding": "Excuse me. Waiting.",
+ "close": "I'm right behind you.",
+ "follow_on": "Follow mode on.",
+ "follow_off": "Follow mode off. Stopping.",
+ "goal_go": "Going to the goal.",
+ "goal_done": "Goal reached.",
+ "stopped": "Stopping.",
+ "arm_on": "Okay, now I'm copying your arms.",
+ "arm_off": "I stopped copying your arms."
+}

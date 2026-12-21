@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+out/
+recordings/
+models/
+sim/third_party/
+voice/clips*/
+config/person_check.npz

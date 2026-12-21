@@ -1,0 +1,14 @@
+{
+ "follow_dist": 0.9415,
+ "margin": 0.1981,
+ "look_ahead": 1.7147,
+ "slow_dist": 1.0367,
+ "v_max": 0.794,
+ "w_max": 0.7055,
+ "predict": 2.9171,
+ "lead": 0.5636,
+ "w_free": 1.348,
+ "w_turn": 0.1056,
+ "turn_gain": 1.5853,
+ "search_w": 0.2896
+}
